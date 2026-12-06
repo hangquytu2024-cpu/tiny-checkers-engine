@@ -6,6 +6,8 @@
 
 An English draughts engine in 4 KB of Python. Bitboard move generation, shift-based capture checks, negamax alpha-beta with a transposition table, history ordering and PVS, capture extensions, and the 40-ply and 400-ply draw rules in the search. Every move is searched to a fixed node budget, so a replay plays the same game.
 
+main.py is the packed form of the readable source, made with `makefun compress`.
+
 ## Run it
 
 ```sh
